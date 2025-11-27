@@ -1,0 +1,56 @@
+# --- Byte-compiled / Optimised files ---
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# --- Distribution / packaging ---
+.Python
+build/
+dist/
+venv/
+env/
+.venv/
+*.egg-info/
+*.egg
+
+# --- Editors and IDEs ---
+.vscode/           # VS Code
+.idea/             # PyCharm/IntelliJ
+*.sublime-project
+*.sublime-workspace
+*.swp              # Vim
+
+# --- OS-specific files ---
+.DS_Store          # macOS
+Thumbs.db          # Windows
+
+# --- Testing and Coverage ---
+.pytest_cache/
+htmlcov/
+.coverage
+
+# --- Documentation ---
+docs/_build/
+
+# --- Temporary / Scratch files ---
+*~
+__MACOSX
+
+# --- Virtual Environments (Common Locations) ---
+# Explicitly ignoring common virtual environment names,
+# even if listed above in distribution/packaging.
+venv/
+env/
+.venv/
+
+# --- Jupyter Notebooks / Data ---
+.ipynb_checkpoints  # Notebook checkpoints
+
+# --- Sensitive or Local Configuration ---
+# DO NOT commit files that contain credentials, keys, or personal paths
+*.env
+*.local
+.flaskenv
+secrets.py
+config.local.py
